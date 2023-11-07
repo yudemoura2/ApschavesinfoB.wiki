@@ -8,3 +8,6 @@
 | US05  | Como professor gostaria de poder visualizar se as chaves estão na guarita ou em algum outro lugar, e também ver se terá algum laboratório disponível para uso  |0  |
 | US06  | Como monitor gostaria de saber com esta a chave a todo momento.  |0  |
 | US07  | Como faxineiro(a) gostaria de receber uma notificação de onde está as chaves para realizar a limpeza dos laboratórios.  |0  |
+
+# Planejamento da Release
+## Release 01- Visualizar os Bolentins dos Alunos 
