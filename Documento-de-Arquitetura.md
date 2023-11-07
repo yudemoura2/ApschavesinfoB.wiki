@@ -9,6 +9,8 @@ A direção busca uma solução em software para substituir a forma manual da id
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno de posse da chave,assim como quando(data e hora)esta foi entregue e devolvida. A solução não implementa
 
 ## 2. Visão dos Casos de Uso 
+![unnamed](https://github.com/yudemoura2/ApschavesinfoB/assets/144709040/a1111eea-a1e9-4dce-ac49-e2c33583e4de)
+
 
 ## 2.1 Altores de Casos de Uso
 
