@@ -26,5 +26,6 @@ O software, a ser implementado, deve permitir identificar o servidor e/ou aluno 
 ## 3. Visão Logica
 
 ## 3.1 Classe
-![Diagrama sem nome drawio](https://github.com/yudemoura2/ApschavesinfoB/assets/144709040/3c8c526a-2888-4dba-b042-8e238c7dd01f)
+![Diagrama sem nome drawio](https://github.com/yudemoura2/ApschavesinfoB/assets/144709040/44fc2e54-910e-4eae-ba35-8dc43fa54084)
+
 
