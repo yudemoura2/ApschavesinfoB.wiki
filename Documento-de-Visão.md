@@ -43,6 +43,10 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Clientes  |Centro de Ensino Médio 01 do Gama.  | Disponibilizar informações sobre os alunos . |
 
 # 3.2  Principais necessidades da parte interessada
+| Necessidade| Prioridade| Interesses | Solução atual | Solução proposta |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|Organizar o controle das chaves| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |
+|Notificar o coordenador quando uma pessoa notificar a autorização do uso da chave| Alta| Manter o controle de uso das chaves.| Utilizando o software de controle das chaves| Exercer uma gerência mais eficiente no uso das chaves. |0  |
 
 # 4.1 Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
