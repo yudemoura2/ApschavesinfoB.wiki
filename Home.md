@@ -1,4 +1,4 @@
 | Membro   | Responsabilidade  |Github |
 | ------------- | ------------- |------------- |
-|Yude  | Faz tudo  | yudemoura2 |
+|Yude  | Faz tudo  | @yudemoura2 |
 
