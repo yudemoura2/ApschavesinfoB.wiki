@@ -22,7 +22,9 @@ O software, a ser implementado, deve permitir identificar o servidor e/ou aluno 
 | Secretário  | O secretário pode registrar nota e consultar dados dos aluno  |  |
 
 ## 2.2 Descrição de Casos de Uso 
-
+| Caso de uso  | Descrição | |
+| ------------- | ------------- |------------- |
+|Login | Entrar no sistema usando as credencias do SUAP.  |  |
 ## 3. Visão Logica
 
 ## 3.1 Classe
