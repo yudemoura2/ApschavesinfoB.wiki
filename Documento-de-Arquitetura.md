@@ -34,6 +34,7 @@ O software, a ser implementado, deve permitir identificar o servidor e/ou aluno 
 *O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
 ## 3.2.1  Cartão CRC
+![classe](https://github.com/CJZIIM/APS-INFO-2B/assets/144709508/80415464-0e6b-4e90-ae44-11ad0e751526)
 
 
 
