@@ -1,1 +1,33 @@
-# rrr
+# 1. Introdução 
+
+# 1.1 Próposito
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma aplicação web para o gerencimento da posse de chaves de uma escola.
+
+# 1.2 Escopo
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores em uma escola.
+
+A direção geral da escola busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves aos seus servidores e alunos.
+
+O software, a ser implementado, deve permitir identificar o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução. A solução não implementa a reserva de espaços da escola.
+
+# 2. Posição 
+
+# 2.1 Oportunidade de Négocios 
+A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+
+# 2.2  Instrução do problema
+
+# 2.3 Instrução de posição do produto
+
+# 3.  Descrições da parte interessada e do usuário
+
+# 3.1 Resumo da parte interessada
+
+# 3.2  Principais necessidades da parte interessada
+
+# 4.0 Visão geral do produto
+
+# 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
