@@ -28,4 +28,37 @@ O software, a ser implementado, deve permitir identificar o servidor e/ou aluno 
 ## 3.1 Classe
 ![Diagrama sem nome drawio](https://github.com/yudemoura2/ApschavesinfoB/assets/144709040/44fc2e54-910e-4eae-ba35-8dc43fa54084)
 
+## 3.2  Colaboração entre Classes
+*O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+
+## 3.2.1  Cartão CRC
+
+
+
+## 3.2.2 Lógica das Responsabilidades
+Classe: Posse
+
+Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+Criar um objeto usuário com os dados repassados.
+
+Criar um objeto chave com os dados repassados.
+
+Verificar se o usuário existe
+
+Verificar se a chave existe
+
+Verificar se a chave está disponível
+
+Verificar autorização do usuário para posse da chave
+
+Responsabilidade: emAberto() - Listar as chaves não devolvidas.
+
+
+Verificar as posses sem data de devolução
+
+Criar uma lista de posses em abertos
+
+Exibir os dados dos usuários e das chaves da lista de posses em abertos
+
 
